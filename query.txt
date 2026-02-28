@@ -1,0 +1,10 @@
+docker run -dt --ipc=host --name pptagent `
+  -e OPENAI_API_KEY="sk-qU1o5tXyp971kM5cp2lffxgHzyFfwon0Ks3uZMUwFjNWE9sU" `
+  -e API_BASE="https://api.openai-proxy.org" `
+  -e LANGUAGE_MODEL="gpt-4.1" `
+  -e VISION_MODEL="gpt-4.1" `
+  -e TEXT_MODEL="text-embedding-3-small" `
+  -p 9297:9297 `
+  -p 8088:8088 `
+  -v "${env:USERPROFILE}:/root" `
+  forceless/pptagent
